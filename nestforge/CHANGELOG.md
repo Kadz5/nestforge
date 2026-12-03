@@ -1,4 +1,9 @@
 # NestForge changelog
+## v4
+- Jobs fixed: they only ask for what exists, and any cleaning or placing counts
+- Dog removed
+- Arrow keys move (up/down) and turn (left/right), WASD still works
+- Front and back doors open and close (E or click)
 ## v3
 - Version label shown in the game (bottom-right and start screen)
 - Server no longer caches files, so updates show up straight away

@@ -1,6 +1,6 @@
 {
   "name": "nestforge",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "description": "NestForge - buy, clean, decorate and flip houses in your browser.",
   "main": "server.js",
   "scripts": { "start": "node server.js" },
