@@ -1,0 +1,9 @@
+{
+  "name": "nestforge",
+  "version": "1.0.0",
+  "description": "NestForge - buy, clean, decorate and flip houses in your browser.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

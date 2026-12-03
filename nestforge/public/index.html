@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NestForge – Renovate. Design. Flip.</title><link rel="icon" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10222b;--teal:#1f6f78;--brass:#e8b04a;--plaster:#f2ece2;--moss:#4f9d7b;--brick:#c4553d}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:var(--ink);color:var(--plaster);font:15px/1.4 'Bricolage Grotesque',system-ui,sans-serif}
+canvas{display:block;position:fixed;inset:0}
+.panel{background:rgba(16,34,43,.82);backdrop-filter:blur(6px);border:1px solid rgba(232,176,74,.35);border-radius:10px;padding:10px 14px}
+#hud{position:fixed;left:14px;top:14px;min-width:190px}#hud b{font-size:22px;color:var(--brass)}
+#bar{height:6px;background:#0007;border-radius:3px;margin-top:6px}#bar i{display:block;height:100%;background:var(--moss);border-radius:3px}
+#jobs{position:fixed;right:14px;top:14px;width:250px}#jobs h4,#menu h3{margin:0 0 6px;font-weight:800}#jobs div{margin:4px 0;font-size:13px}
+#cross{position:fixed;left:50%;top:50%;width:8px;height:8px;margin:-4px;border:2px solid #fff;border-radius:50%;opacity:.8;pointer-events:none}
+#hint{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);font-size:13px}
+#toast{position:fixed;top:76px;left:50%;transform:translateX(-50%);background:var(--brass);color:var(--ink);padding:7px 16px;border-radius:20px;font-weight:600;opacity:0;transition:opacity .25s}
+.ov{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(10,20,26,.78)}
+#start{flex-direction:column;text-align:center}#start img{width:120px}#start h1{font-size:54px;margin:6px 0 0;font-weight:800;letter-spacing:.02em}#start p{margin:4px 0 18px;color:var(--brass)}
+button{font:inherit;cursor:pointer;border:0;border-radius:8px;padding:8px 14px;background:var(--brass);color:var(--ink);font-weight:600}button:hover{filter:brightness(1.1)}button:disabled{opacity:.4;cursor:not-allowed}
+button.alt{background:#ffffff1a;color:var(--plaster)}button.on{outline:2px solid var(--plaster)}
+#start button{font-size:18px;padding:12px 30px}#start small{margin-top:16px;max-width:560px;color:#bcd}
+#menu{max-width:760px;width:94%;max-height:86vh;overflow:auto}#tabs{display:flex;gap:6px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}.card{background:#ffffff12;border-radius:8px;padding:10px}.card b{display:block}
+.sw{display:inline-block;width:34px;height:34px;margin:3px;padding:0;border:2px solid #fff4}
+[hidden]{display:none!important}
+</style></head><body>
+<div id="hud" class="panel"><div><b id="money"></b></div><div id="lvl"></div><div id="bar"><i></i></div><div id="clock"></div></div>
+<div id="jobs" class="panel"><h4>Jobs</h4><div id="joblist"></div></div>
+<div id="cross"></div><div id="hint" class="panel"></div><div id="toast"></div>
+<div id="menuov" class="ov" hidden><div id="menu" class="panel"></div></div>
+<div id="start" class="ov"><img src="logo.svg" alt=""><h1>NestForge</h1><p>Renovate. Design. Flip.</p><button id="play">Play</button>
+<small>WASD move · Shift run · Mouse look · Click clean or place · B menu · R rotate · C recolour · E pick up · G graphics</small></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module" src="game.js"></script></body></html>
