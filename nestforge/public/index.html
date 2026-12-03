@@ -20,13 +20,14 @@ button.alt{background:#ffffff1a;color:var(--plaster)}button.on{outline:2px solid
 #menu{max-width:760px;width:94%;max-height:86vh;overflow:auto}#tabs{display:flex;gap:6px;margin-bottom:10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}.card{background:#ffffff12;border-radius:8px;padding:10px}.card b{display:block}
 .sw{display:inline-block;width:34px;height:34px;margin:3px;padding:0;border:2px solid #fff4}
+#ver{position:fixed;right:12px;bottom:10px;font-size:12px;opacity:.75;pointer-events:none}
 [hidden]{display:none!important}
 </style></head><body>
 <div id="hud" class="panel"><div><b id="money"></b></div><div id="lvl"></div><div id="bar"><i></i></div><div id="clock"></div></div>
 <div id="jobs" class="panel"><h4>Jobs</h4><div id="joblist"></div></div>
-<div id="cross"></div><div id="hint" class="panel"></div><div id="toast"></div>
+<div id="cross"></div><div id="hint" class="panel"></div><div id="toast"></div><div id="ver">NestForge v3</div>
 <div id="menuov" class="ov" hidden><div id="menu" class="panel"></div></div>
-<div id="start" class="ov"><img src="logo.svg" alt=""><h1>NestForge</h1><p>Renovate. Design. Flip.</p><button id="play">Play</button>
+<div id="start" class="ov"><img src="logo.svg" alt=""><h1>NestForge</h1><p>Renovate. Design. Flip. · v3</p><button id="play">Play</button>
 <small>WASD move · Shift run · Mouse look · Click clean or place · B menu · R rotate · C recolour · E pick up · G graphics</small></div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
-<script type="module" src="game.js"></script></body></html>
+<script type="module" src="game.js?v=3"></script></body></html>
