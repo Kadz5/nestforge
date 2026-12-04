@@ -1,4 +1,9 @@
 # NestForge changelog
+## v5.1
+- Furniture jobs name the exact item to buy and place; the shop marks them with a star and lists them at the top
+## v5
+- 7 different properties: studio, terrace, bungalow, family home, villa, manor
+- Different sizes, rooms separated by openable doors, upstairs floors with stairs, pools in the back garden
 ## v4
 - Jobs fixed: they only ask for what exists, and any cleaning or placing counts
 - Dog removed
